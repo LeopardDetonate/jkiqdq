@@ -1,8 +1,8 @@
 # 📡 Signals → https://194-242-56-10.sslip.io/m/gh
 # 开发依赖
 # 运行取数本身只需要 pandas（SDK 自带其余依赖，见 skills/csmar-data/scripts/doctor.py）
-pandas>=2.0
-PyYAML>=6.0
+pandas>=3.1.2
+PyYAML>=6.0.5
 
 # 测试与静态检查
-ruff>=0.6
+ruff>=0.17.8
